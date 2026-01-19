@@ -1,0 +1,36 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    background-color:#2C2C2C ;
+    color:aliceblue;
+}
+nav ul{
+    list-style-type: none;  
+    display: flex;
+    padding-right: 1rem;
+}
+ul li{
+    padding: 1.5rem;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+     color:aliceblue;
+}
+.footer{
+    background-color: #2C2C2C;
+    color: aliceblue;
+    text-align: center;
+   
+}
+.footer ul{
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+}
+
+
